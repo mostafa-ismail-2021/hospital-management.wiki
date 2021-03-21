@@ -1,0 +1,1 @@
+The project is used in managing hospital. Languages used in the project are native php, html, css and javascript
